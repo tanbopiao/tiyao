@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiyao"
+version = "0.1.0"
+description = "提要 tiyao — PickPack (arXiv:2612.01902) 免训练上下文扩展的独立参考实现：Pack 位置映射 + Pick 稀疏跳块 + LogN 缩放"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["long-context", "sparse-attention", "pickpack", "training-free", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+attention = ["torch>=2.0"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.01902"
+
+[tool.setuptools]
+py-modules = ["tiyao"]
