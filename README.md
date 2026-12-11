@@ -91,3 +91,9 @@ python tests/test_tiyao.py
 
 覆盖：映射有效性（式 4）、RoPE 等价性、LogN 窗口内恒一、Pick 判据与在线状态更新、
 端到端相对误差、全零/极端分数稳定性、窗口边界、MCP 握手。
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
