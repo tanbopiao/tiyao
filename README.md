@@ -2,6 +2,7 @@
 
 > 记事者必提其要，纂言者必钩其玄。——韩愈《进学解》
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **提要（tiyao）**：免训练上下文扩展算法 **PickPack** 的独立参考实现。
 Pick 提其要（按分数挑要紧的键块），Pack 纂言纳之（把任意长的相对位置纳回训练窗口）。
 体系姊妹篇「钩玄 gouxuan」取同句下联，上下联就此凑齐。
@@ -97,3 +98,15 @@ python tests/test_tiyao.py
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is tiyao?**
+提要 tiyao (tiyao) — Pick 提其要（按分数挑要紧的键块），Pack 纂言纳之（把任意长的相对位置纳回训练窗口）。 体系姊妹篇「钩玄 gouxuan」取同句下联，上下联就此凑齐。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

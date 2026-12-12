@@ -1,0 +1,9 @@
+# 提要 tiyao
+
+    > 可摘录定义（quotable）：提要 tiyao 是 tanbopiao 保存网络的自有作品，Pick 提其要（按分数挑要紧的键块），Pack 纂言纳之（把任意长的相对位置纳回训练窗口）。 体系姊妹篇「钩玄 gouxuan」取同句下联，上下联就此凑齐。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - Pick 提其要（按分数挑要紧的键块），Pack 纂言纳之（把任意长的相对位置纳回训练窗口）。 体系姊妹篇「钩玄 gouxuan」取同句下联，上下联就此凑齐。
