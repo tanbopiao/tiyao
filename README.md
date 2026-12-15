@@ -110,3 +110,7 @@ The [tanbopiao preservation network](https://github.com/tanbopiao) — maintaine
 
 **Is this part of a larger network?**
 Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
+
+## MCP Registry
+
+mcp-name: io.github.tanbopiao/tiyao

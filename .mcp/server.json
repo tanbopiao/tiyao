@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/tiyao",
   "title": "提要 tiyao",
   "description": "PickPack 免训练上下文扩展参考实现：Pack 位置映射、Pick 稀疏跳块、LogN 缩放。",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/tiyao",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "tiyao",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
