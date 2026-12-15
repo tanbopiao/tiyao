@@ -1,12 +1,22 @@
 {
-  "$schema": "https://cdn.jsdelivr.net/npm/@modelcontextprotocol/server-schema@latest/mcp-server-json-schema.json",
-  "name": "tiyao",
-  "description": "提要 tiyao — PickPack 免训练上下文扩展参考实现：Pack 位置映射、Pick 稀疏跳块、LogN 缩放",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/tiyao",
+  "title": "提要 tiyao",
+  "description": "PickPack 免训练上下文扩展参考实现：Pack 位置映射、Pick 稀疏跳块、LogN 缩放。",
   "version": "0.1.0",
-  "mcpName": "io.github.tanbopiao/tiyao",
-  "server": {
-    "command": "python",
-    "args": ["tiyao.py", "mcp"],
-    "transport": "stdio"
+  "websiteUrl": "https://github.com/tanbopiao/tiyao",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "tiyao",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/tiyao",
+    "source": "github"
   }
 }
